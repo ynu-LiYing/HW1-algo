@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "n": 1000,
+      "random_s": 0.00157,
+      "reverse_s": 0.001172,
+      "sorted_s": 0.001127,
+      "random_cmp": 8707,
+      "reverse_cmp": 5045,
+      "sorted_cmp": 4932
+    },
+    {
+      "n": 2000,
+      "random_s": 0.003281,
+      "reverse_s": 0.002529,
+      "sorted_s": 0.002478,
+      "random_cmp": 19381,
+      "reverse_cmp": 11097,
+      "sorted_cmp": 10864
+    },
+    {
+      "n": 4000,
+      "random_s": 0.007125,
+      "reverse_s": 0.005248,
+      "sorted_s": 0.005376,
+      "random_cmp": 42796,
+      "reverse_cmp": 24215,
+      "sorted_cmp": 23728
+    },
+    {
+      "n": 8000,
+      "random_s": 0.015554,
+      "reverse_s": 0.011185,
+      "sorted_s": 0.010972,
+      "random_cmp": 93662,
+      "reverse_cmp": 52501,
+      "sorted_cmp": 51456
+    }
+  ]
+}

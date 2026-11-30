@@ -1,0 +1,7 @@
+{
+  "checkpoint2_index": 600,
+  "checkpoint2_comparisons": 10,
+  "sequential_comparisons": 601,
+  "max_comparisons_all": 11,
+  "mean_comparisons_all": 9.0117
+}

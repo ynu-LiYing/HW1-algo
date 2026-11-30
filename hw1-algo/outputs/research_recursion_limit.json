@@ -1,0 +1,20 @@
+{
+  "python_version": "3.14.7",
+  "default_limit": 1000,
+  "n_100k": {
+    "n": 100000,
+    "depth": 17,
+    "comparisons": 1536438,
+    "seconds": 0.2637,
+    "error": null
+  },
+  "low_limit": 15,
+  "low_limit_result": "触发 RecursionError",
+  "limit_100_n_100k": {
+    "n": 100000,
+    "depth": 17,
+    "comparisons": 1536438,
+    "seconds": 0.2694,
+    "error": null
+  }
+}

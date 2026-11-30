@@ -1,0 +1,87 @@
+{
+  "trials": 200,
+  "results": [
+    {
+      "label": "有序表（正常前提）",
+      "correct": 200,
+      "wrong": 0,
+      "missing": 0,
+      "hit_rate": 1.0,
+      "mean_comparisons": 9.015
+    },
+    {
+      "label": "完全打乱",
+      "correct": 3,
+      "wrong": 0,
+      "missing": 197,
+      "hit_rate": 0.015,
+      "mean_comparisons": 10.065
+    },
+    {
+      "label": "降序表（排反了）",
+      "correct": 0,
+      "wrong": 0,
+      "missing": 200,
+      "hit_rate": 0.0,
+      "mean_comparisons": 10.435
+    }
+  ],
+  "demo_rows": [
+    {
+      "target": 2.25,
+      "sorted_index": 0,
+      "sorted_verdict": "正确",
+      "shuffled_index": -1,
+      "shuffled_value": "—",
+      "shuffled_verdict": "未找到"
+    },
+    {
+      "target": 3.0,
+      "sorted_index": 300,
+      "sorted_verdict": "正确",
+      "shuffled_index": -1,
+      "shuffled_value": "—",
+      "shuffled_verdict": "未找到"
+    },
+    {
+      "target": 3.75,
+      "sorted_index": 600,
+      "sorted_verdict": "正确",
+      "shuffled_index": -1,
+      "shuffled_value": "—",
+      "shuffled_verdict": "未找到"
+    },
+    {
+      "target": 3.9,
+      "sorted_index": 660,
+      "sorted_verdict": "正确",
+      "shuffled_index": -1,
+      "shuffled_value": "—",
+      "shuffled_verdict": "未找到"
+    },
+    {
+      "target": 4.25,
+      "sorted_index": 800,
+      "sorted_verdict": "正确",
+      "shuffled_index": -1,
+      "shuffled_value": "—",
+      "shuffled_verdict": "未找到"
+    },
+    {
+      "target": 4.8075,
+      "sorted_index": 1023,
+      "sorted_verdict": "正确",
+      "shuffled_index": -1,
+      "shuffled_value": "—",
+      "shuffled_verdict": "未找到"
+    },
+    {
+      "target": 3.3333,
+      "sorted_index": -1,
+      "sorted_verdict": "未找到",
+      "shuffled_index": -1,
+      "shuffled_value": "—",
+      "shuffled_verdict": "未找到"
+    }
+  ]
+}

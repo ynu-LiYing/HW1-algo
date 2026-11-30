@@ -1,0 +1,21 @@
+{
+  "checkpoint1_result": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    9
+  ],
+  "demo": [
+    8,
+    3,
+    5,
+    1,
+    9,
+    2
+  ],
+  "depth_8000": 13,
+  "comparisons_8000": 93662,
+  "random_crosscheck_cases": 2000
+}

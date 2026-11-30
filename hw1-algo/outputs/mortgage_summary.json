@@ -1,0 +1,411 @@
+{
+  "selected_index": 63,
+  "selected_rate_percent": 4.39,
+  "selected_payment": 5001.7,
+  "gap_to_5000": 1.7,
+  "binary_comparisons": 7,
+  "neighbor_checks": 2,
+  "sequential_comparisons": 100,
+  "rows": [
+    {
+      "rate_percent": 2.5,
+      "monthly_payment": 3951.21
+    },
+    {
+      "rate_percent": 2.53,
+      "monthly_payment": 3966.82
+    },
+    {
+      "rate_percent": 2.56,
+      "monthly_payment": 3982.47
+    },
+    {
+      "rate_percent": 2.59,
+      "monthly_payment": 3998.16
+    },
+    {
+      "rate_percent": 2.62,
+      "monthly_payment": 4013.88
+    },
+    {
+      "rate_percent": 2.65,
+      "monthly_payment": 4029.64
+    },
+    {
+      "rate_percent": 2.68,
+      "monthly_payment": 4045.43
+    },
+    {
+      "rate_percent": 2.71,
+      "monthly_payment": 4061.26
+    },
+    {
+      "rate_percent": 2.74,
+      "monthly_payment": 4077.12
+    },
+    {
+      "rate_percent": 2.77,
+      "monthly_payment": 4093.01
+    },
+    {
+      "rate_percent": 2.8,
+      "monthly_payment": 4108.94
+    },
+    {
+      "rate_percent": 2.83,
+      "monthly_payment": 4124.91
+    },
+    {
+      "rate_percent": 2.86,
+      "monthly_payment": 4140.91
+    },
+    {
+      "rate_percent": 2.89,
+      "monthly_payment": 4156.95
+    },
+    {
+      "rate_percent": 2.92,
+      "monthly_payment": 4173.02
+    },
+    {
+      "rate_percent": 2.95,
+      "monthly_payment": 4189.12
+    },
+    {
+      "rate_percent": 2.98,
+      "monthly_payment": 4205.26
+    },
+    {
+      "rate_percent": 3.01,
+      "monthly_payment": 4221.44
+    },
+    {
+      "rate_percent": 3.04,
+      "monthly_payment": 4237.64
+    },
+    {
+      "rate_percent": 3.07,
+      "monthly_payment": 4253.89
+    },
+    {
+      "rate_percent": 3.1,
+      "monthly_payment": 4270.16
+    },
+    {
+      "rate_percent": 3.13,
+      "monthly_payment": 4286.48
+    },
+    {
+      "rate_percent": 3.16,
+      "monthly_payment": 4302.82
+    },
+    {
+      "rate_percent": 3.19,
+      "monthly_payment": 4319.2
+    },
+    {
+      "rate_percent": 3.22,
+      "monthly_payment": 4335.62
+    },
+    {
+      "rate_percent": 3.25,
+      "monthly_payment": 4352.06
+    },
+    {
+      "rate_percent": 3.28,
+      "monthly_payment": 4368.55
+    },
+    {
+      "rate_percent": 3.31,
+      "monthly_payment": 4385.06
+    },
+    {
+      "rate_percent": 3.34,
+      "monthly_payment": 4401.61
+    },
+    {
+      "rate_percent": 3.37,
+      "monthly_payment": 4418.19
+    },
+    {
+      "rate_percent": 3.4,
+      "monthly_payment": 4434.81
+    },
+    {
+      "rate_percent": 3.43,
+      "monthly_payment": 4451.46
+    },
+    {
+      "rate_percent": 3.46,
+      "monthly_payment": 4468.15
+    },
+    {
+      "rate_percent": 3.49,
+      "monthly_payment": 4484.87
+    },
+    {
+      "rate_percent": 3.52,
+      "monthly_payment": 4501.62
+    },
+    {
+      "rate_percent": 3.55,
+      "monthly_payment": 4518.4
+    },
+    {
+      "rate_percent": 3.58,
+      "monthly_payment": 4535.22
+    },
+    {
+      "rate_percent": 3.61,
+      "monthly_payment": 4552.07
+    },
+    {
+      "rate_percent": 3.64,
+      "monthly_payment": 4568.96
+    },
+    {
+      "rate_percent": 3.67,
+      "monthly_payment": 4585.88
+    },
+    {
+      "rate_percent": 3.7,
+      "monthly_payment": 4602.83
+    },
+    {
+      "rate_percent": 3.73,
+      "monthly_payment": 4619.81
+    },
+    {
+      "rate_percent": 3.76,
+      "monthly_payment": 4636.83
+    },
+    {
+      "rate_percent": 3.79,
+      "monthly_payment": 4653.88
+    },
+    {
+      "rate_percent": 3.82,
+      "monthly_payment": 4670.97
+    },
+    {
+      "rate_percent": 3.85,
+      "monthly_payment": 4688.08
+    },
+    {
+      "rate_percent": 3.88,
+      "monthly_payment": 4705.23
+    },
+    {
+      "rate_percent": 3.91,
+      "monthly_payment": 4722.41
+    },
+    {
+      "rate_percent": 3.94,
+      "monthly_payment": 4739.63
+    },
+    {
+      "rate_percent": 3.97,
+      "monthly_payment": 4756.87
+    },
+    {
+      "rate_percent": 4.0,
+      "monthly_payment": 4774.15
+    },
+    {
+      "rate_percent": 4.03,
+      "monthly_payment": 4791.46
+    },
+    {
+      "rate_percent": 4.06,
+      "monthly_payment": 4808.81
+    },
+    {
+      "rate_percent": 4.09,
+      "monthly_payment": 4826.18
+    },
+    {
+      "rate_percent": 4.12,
+      "monthly_payment": 4843.59
+    },
+    {
+      "rate_percent": 4.15,
+      "monthly_payment": 4861.03
+    },
+    {
+      "rate_percent": 4.18,
+      "monthly_payment": 4878.51
+    },
+    {
+      "rate_percent": 4.21,
+      "monthly_payment": 4896.01
+    },
+    {
+      "rate_percent": 4.24,
+      "monthly_payment": 4913.55
+    },
+    {
+      "rate_percent": 4.27,
+      "monthly_payment": 4931.11
+    },
+    {
+      "rate_percent": 4.3,
+      "monthly_payment": 4948.71
+    },
+    {
+      "rate_percent": 4.33,
+      "monthly_payment": 4966.35
+    },
+    {
+      "rate_percent": 4.36,
+      "monthly_payment": 4984.01
+    },
+    {
+      "rate_percent": 4.39,
+      "monthly_payment": 5001.7
+    },
+    {
+      "rate_percent": 4.42,
+      "monthly_payment": 5019.43
+    },
+    {
+      "rate_percent": 4.45,
+      "monthly_payment": 5037.19
+    },
+    {
+      "rate_percent": 4.48,
+      "monthly_payment": 5054.98
+    },
+    {
+      "rate_percent": 4.51,
+      "monthly_payment": 5072.8
+    },
+    {
+      "rate_percent": 4.54,
+      "monthly_payment": 5090.65
+    },
+    {
+      "rate_percent": 4.57,
+      "monthly_payment": 5108.53
+    },
+    {
+      "rate_percent": 4.6,
+      "monthly_payment": 5126.44
+    },
+    {
+      "rate_percent": 4.63,
+      "monthly_payment": 5144.39
+    },
+    {
+      "rate_percent": 4.66,
+      "monthly_payment": 5162.36
+    },
+    {
+      "rate_percent": 4.69,
+      "monthly_payment": 5180.37
+    },
+    {
+      "rate_percent": 4.72,
+      "monthly_payment": 5198.41
+    },
+    {
+      "rate_percent": 4.75,
+      "monthly_payment": 5216.47
+    },
+    {
+      "rate_percent": 4.78,
+      "monthly_payment": 5234.57
+    },
+    {
+      "rate_percent": 4.81,
+      "monthly_payment": 5252.7
+    },
+    {
+      "rate_percent": 4.84,
+      "monthly_payment": 5270.86
+    },
+    {
+      "rate_percent": 4.87,
+      "monthly_payment": 5289.05
+    },
+    {
+      "rate_percent": 4.9,
+      "monthly_payment": 5307.27
+    },
+    {
+      "rate_percent": 4.93,
+      "monthly_payment": 5325.52
+    },
+    {
+      "rate_percent": 4.96,
+      "monthly_payment": 5343.8
+    },
+    {
+      "rate_percent": 4.99,
+      "monthly_payment": 5362.11
+    },
+    {
+      "rate_percent": 5.02,
+      "monthly_payment": 5380.45
+    },
+    {
+      "rate_percent": 5.05,
+      "monthly_payment": 5398.82
+    },
+    {
+      "rate_percent": 5.08,
+      "monthly_payment": 5417.21
+    },
+    {
+      "rate_percent": 5.11,
+      "monthly_payment": 5435.64
+    },
+    {
+      "rate_percent": 5.14,
+      "monthly_payment": 5454.1
+    },
+    {
+      "rate_percent": 5.17,
+      "monthly_payment": 5472.59
+    },
+    {
+      "rate_percent": 5.2,
+      "monthly_payment": 5491.11
+    },
+    {
+      "rate_percent": 5.23,
+      "monthly_payment": 5509.66
+    },
+    {
+      "rate_percent": 5.26,
+      "monthly_payment": 5528.23
+    },
+    {
+      "rate_percent": 5.29,
+      "monthly_payment": 5546.84
+    },
+    {
+      "rate_percent": 5.32,
+      "monthly_payment": 5565.47
+    },
+    {
+      "rate_percent": 5.35,
+      "monthly_payment": 5584.14
+    },
+    {
+      "rate_percent": 5.38,
+      "monthly_payment": 5602.83
+    },
+    {
+      "rate_percent": 5.41,
+      "monthly_payment": 5621.55
+    },
+    {
+      "rate_percent": 5.44,
+      "monthly_payment": 5640.3
+    },
+    {
+      "rate_percent": 5.47,
+      "monthly_payment": 5659.08
+    }
+  ]
+}

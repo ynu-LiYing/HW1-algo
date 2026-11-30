@@ -1,0 +1,74 @@
+{
+  "rows": [
+    {
+      "n": 16,
+      "binary_present": 3.32,
+      "sequential_present": 8.47,
+      "binary_absent": 4.13,
+      "sequential_absent": 16.0
+    },
+    {
+      "n": 32,
+      "binary_present": 4.26,
+      "sequential_present": 16.07,
+      "binary_absent": 5.04,
+      "sequential_absent": 32.0
+    },
+    {
+      "n": 64,
+      "binary_present": 5.12,
+      "sequential_present": 29.66,
+      "binary_absent": 6.05,
+      "sequential_absent": 64.0
+    },
+    {
+      "n": 128,
+      "binary_present": 5.94,
+      "sequential_present": 67.24,
+      "binary_absent": 7.04,
+      "sequential_absent": 128.0
+    },
+    {
+      "n": 256,
+      "binary_present": 7.12,
+      "sequential_present": 129.89,
+      "binary_absent": 8.0,
+      "sequential_absent": 256.0
+    },
+    {
+      "n": 512,
+      "binary_present": 7.85,
+      "sequential_present": 255.48,
+      "binary_absent": 9.0,
+      "sequential_absent": 512.0
+    },
+    {
+      "n": 1024,
+      "binary_present": 8.72,
+      "sequential_present": 436.71,
+      "binary_absent": 10.0,
+      "sequential_absent": 1024.0
+    },
+    {
+      "n": 2048,
+      "binary_present": 9.97,
+      "sequential_present": 1106.39,
+      "binary_absent": 11.0,
+      "sequential_absent": 2048.0
+    },
+    {
+      "n": 4096,
+      "binary_present": 10.73,
+      "sequential_present": 1896.79,
+      "binary_absent": 12.01,
+      "sequential_absent": 4096.0
+    },
+    {
+      "n": 8192,
+      "binary_present": 11.75,
+      "sequential_present": 4115.99,
+      "binary_absent": 13.0,
+      "sequential_absent": 8192.0
+    }
+  ]
+}

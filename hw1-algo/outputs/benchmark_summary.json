@@ -1,0 +1,45 @@
+{
+  "rows": [
+    {
+      "n": 1000,
+      "bubble_s": 0.024593,
+      "merge_s": 0.001036,
+      "sorted_s": 5.2e-05,
+      "bubble_comparisons": 499500,
+      "bubble_swaps": 247537,
+      "merge_comparisons": 8707,
+      "merge_depth": 10
+    },
+    {
+      "n": 2000,
+      "bubble_s": 0.103835,
+      "merge_s": 0.002293,
+      "sorted_s": 0.000149,
+      "bubble_comparisons": 1999000,
+      "bubble_swaps": 981954,
+      "merge_comparisons": 19381,
+      "merge_depth": 11
+    },
+    {
+      "n": 4000,
+      "bubble_s": 0.426654,
+      "merge_s": 0.004703,
+      "sorted_s": 0.000259,
+      "bubble_comparisons": 7998000,
+      "bubble_swaps": 3946324,
+      "merge_comparisons": 42796,
+      "merge_depth": 12
+    },
+    {
+      "n": 8000,
+      "bubble_s": 1.744596,
+      "merge_s": 0.01033,
+      "sorted_s": 0.000582,
+      "bubble_comparisons": 31996000,
+      "bubble_swaps": 16023911,
+      "merge_comparisons": 93662,
+      "merge_depth": 13
+    }
+  ],
+  "speedup_8000": 168.89
+}
